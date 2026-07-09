@@ -66,6 +66,28 @@ tail -f ~/.fm-shim/fm-shim.log
 ```
 
 
+## Add to pi.dev
+
+In your `models.json` file, add:
+
+```json
+{
+    "providers": {
+        "local-intelligence": {
+            "baseUrl": "http://127.0.0.1:11435/v1",
+            "api": "openai-completions",
+            "apiKey": "ollama",
+            "compat": {
+                "supportsDeveloperRole": false,
+                "supportsReasoningEffort": false
+            },
+            "models": [{ "id": "local-intelligence" }]
+        }
+    }
+}
+```
+
+
 ## Credits
 
 This solution is based on https://blog.gluendo.com/fr/blog/llm-local-prive-mac-apple-silicon/
